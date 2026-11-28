@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trinity Energy Systems | Power quality and energy metering</title>
+<meta name="description" content="Independent redesign concept for Trinity Energy Systems Pvt. Ltd., Vadodara: energy meters, power factor correction, demand controllers, harmonic filters and power quality services.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="concept-bar" role="note">
+  <p>Independent website redesign concept by Giri Chowdari. Not affiliated with or endorsed by Trinity Energy Systems. <a href="mailto:vemanagirichowdari@gmail.com">vemanagirichowdari@gmail.com</a></p>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Trinity Energy Systems, back to top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M7 20c3-9 6-9 8.6 0s5.7 9 8.6 0 5.7-9 8.8 0" fill="none" stroke="var(--phase-r)" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M7 20c3 9 6 9 8.6 0" fill="none" stroke="var(--phase-y)" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M24.2 20c2.9 9 5.8 9 8.8 0" fill="none" stroke="var(--phase-b)" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text"><strong>Trinity</strong> Energy Systems</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-open" d="M3 7h18M3 12h18M3 17h18"/><path class="i-close" d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="#finder">Find a product</a>
+      <a href="#products">Products</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-small" href="#enquire" data-form="demo">Request a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="tagline">Change makers in intelligent power quality management</p>
+      <h1 id="hero-title">Measure it. Correct it. Keep the panel healthy.</h1>
+      <p class="lede">Trinity Energy Systems makes energy meters, power factor correction relays and panels, demand controllers, harmonic filter reactors, current transformers and protection devices at its works in Savli, Vadodara. It was an early adopter of emerging digital technologies such as IoT.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#finder">Find the right product</a>
+        <a class="btn btn-ghost" href="#enquire" data-form="quote">Get a quote</a>
+      </div>
+      <p class="hero-call">Customer care: <a href="tel:+917043599800">+91-70435 99800</a></p>
+    </div>
+
+    <figure class="scope" aria-labelledby="scope-cap">
+      <div class="scope-face">
+        <svg class="scope-svg" viewBox="0 0 480 260" role="img" aria-labelledby="scope-title">
+          <title id="scope-title">Illustrated three-phase waveform</title>
+          <g class="grid" aria-hidden="true">
+            <path d="M0 130H480"/>
+            <path d="M60 0V260M120 0V260M180 0V260M240 0V260M300 0V260M360 0V260M420 0V260M0 40H480M0 85H480M0 175H480M0 220H480"/>
+          </g>
+          <path class="wave wave-r" id="wave-r" d=""/>
+          <path class="wave wave-y" id="wave-y" d=""/>
+          <path class="wave wave-b" id="wave-b" d=""/>
+        </svg>
+        <div class="scope-legend" aria-hidden="true">
+          <span class="lg lg-r">R</span><span class="lg lg-y">Y</span><span class="lg lg-b">B</span>
+        </div>
+      </div>
+      <div class="scope-controls" role="group" aria-label="Waveform view">
+        <button type="button" class="seg" data-wave="distorted" aria-pressed="true">With harmonics</button>
+        <button type="button" class="seg" data-wave="clean" aria-pressed="false">Corrected</button>
+      </div>
+      <figcaption id="scope-cap">Illustration only, not measured data. A harmonics audit shows what your own supply looks like.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section finder" id="finder" aria-labelledby="finder-title">
+  <div class="wrap">
+    <h2 id="finder-title">Find the right product</h2>
+    <p class="section-lede">Pick what you need to do. We will point you to the product families worth starting with.</p>
+
+    <div class="finder-grid">
+      <fieldset class="goals">
+        <legend>What do you need to do?</legend>
+        <label class="goal"><input type="radio" name="goal" value="measure"><span>Measure energy use</span></label>
+        <label class="goal"><input type="radio" name="goal" value="monitor"><span>Monitor remotely or across many feeders</span></label>
+        <label class="goal"><input type="radio" name="goal" value="pf"><span>Correct power factor</span></label>
+        <label class="goal"><input type="radio" name="goal" value="demand"><span>Control demand and log data</span></label>
+        <label class="goal"><input type="radio" name="goal" value="harmonics"><span>Reduce harmonics</span></label>
+        <label class="goal"><input type="radio" name="goal" value="protect"><span>Protect motors and equipment</span></label>
+        <label class="goal"><input type="radio" name="goal" value="ct"><span>Step down current for metering</span></label>
+        <label class="goal"><input type="radio" name="goal" value="prepaid"><span>Run prepaid metering</span></label>
+      </fieldset>
+
+      <div class="finder-result" id="finder-result" aria-live="polite">
+        <div class="finder-empty">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><path d="M32 32 46 20"/><circle cx="32" cy="32" r="3"/></svg>
+          <p>Choose a goal to see a suggested starting point.</p>
+        </div>
+      </div>
+    </div>
+    <p class="finder-note">Suggested starting point, confirm with Trinity. These pairings are this concept's own guidance, not Trinity's selection advice, and they carry no technical specifications.</p>
+  </div>
+</section>
+
+<section class="section products" id="products" aria-labelledby="products-title">
+  <div class="wrap">
+    <h2 id="products-title">Product families</h2>
+    <p class="section-lede">Eight families, with the model names listed on Trinity's current website. Datasheets and ratings come from Trinity.</p>
+
+    <ul class="rail" role="list">
+      <li class="module" id="fam-basic">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Basic Energy Meters</h3>
+        <p>Panel meters for reading energy and electrical values at a feeder or machine.</p>
+        <ul class="models" role="list" aria-label="Models"><li>ME2A1</li><li>ME2V1</li><li>ME2A3</li><li>ME2V3</li><li>ME2F1</li><li>PF300</li><li>Infinity</li><li>Entity</li><li>VAF</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Basic Energy Meters">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-smart">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Intelligent Meters &amp; Smart Meters</h3>
+        <p>Meters built for monitoring and connecting into energy management.</p>
+        <ul class="models" role="list" aria-label="Models"><li>Tiny Pro 6</li><li>NF29</li><li>Empower Plus</li><li>Blind Measuring Module</li><li>SLM-PRO</li><li>Power PRO</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Intelligent Meters & Smart Meters">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-demand">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Demand Controllers &amp; Data Loggers</h3>
+        <p>For keeping demand in check and recording what happened, when.</p>
+        <ul class="models" role="list" aria-label="Models"><li>Xpert Lite</li><li>Xpert Pro</li><li>Xpert Plus</li><li>Goblin Plus</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Demand Controllers & Data Loggers">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-pfc">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Power Factor Correction Relays</h3>
+        <p>Relays that switch capacitor stages to hold power factor where you want it.</p>
+        <ul class="models" role="list" aria-label="Models"><li>APFCR</li><li>NEWTON+</li><li>Accuvar</li><li>PFC1729</li><li>VAR-Z16</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Power Factor Correction Relays">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-filter">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Passive Filter Reactors</h3>
+        <p>Reactors and switching modules used alongside capacitor banks where harmonics are present.</p>
+        <ul class="models" role="list" aria-label="Models"><li>De-tuned Filters</li><li>Thyristor Switching Modules</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Passive Filter Reactors">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-ct">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Current Transformers</h3>
+        <p>Instrument and control transformers that feed meters and relays.</p>
+        <ul class="models" role="list" aria-label="Models"><li>Tape Wound BPL Type 5/1 Amp</li><li>Resin Cast WPL/BPL Type</li><li>11 KV CT/PT</li><li>Control Transformer</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Current Transformers">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-protect">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Protection Devices</h3>
+        <p>Relays that watch for leakage, earth faults and motor trouble, plus generator changeover.</p>
+        <ul class="models" role="list" aria-label="Models"><li>Earth To Leakage Relay</li><li>Motor Protection Device</li><li>Earth Fault Relay</li><li>AMF Relay</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Protection Devices">Get a quote for this family</a>
+      </li>
+      <li class="module" id="fam-panels">
+        <div class="terminals" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Panels</h3>
+        <p>Assembled power factor correction panels.</p>
+        <ul class="models" role="list" aria-label="Models"><li>Real Time Power Factor Correction Panel</li><li>Hybrid Power Factor Correction Panel</li><li>LL-PFC</li></ul>
+        <a class="mod-link" href="#enquire" data-form="quote" data-family="Panels">Get a quote for this family</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section solutions" id="solutions" aria-labelledby="solutions-title">
+  <div class="wrap">
+    <h2 id="solutions-title">Solutions and services</h2>
+    <div class="sol-grid">
+      <article class="sol-lead" id="sol-audit">
+        <h3>Harmonics audit and thermal audit</h3>
+        <p>The audit helps end users understand what is happening in their electrical system, then recommends solutions. It looks at:</p>
+        <ul class="checks">
+          <li>Harmonics</li>
+          <li>Voltage and current imbalance</li>
+          <li>Excess power drawn</li>
+          <li>Power factor</li>
+          <li>Heating of busbars and cables</li>
+        </ul>
+        <a class="btn" href="#enquire" data-form="demo" data-family="Harmonics Audit & Thermal Audit">Ask about an audit</a>
+      </article>
+      <ul class="sol-list" role="list">
+        <li id="sol-ems"><h3>Energy management systems</h3><p>Available cloud based or local.</p></li>
+        <li id="sol-prepaid"><h3>Prepaid meter management</h3><p>Managing prepaid metering for your sites.</p></li>
+        <li id="sol-apfc"><h3>Smart APFC management</h3><p>Managing automatic power factor correction.</p></li>
+        <li id="sol-rtpfc"><h3>RTPFC panels</h3><p>Real time power factor correction panels. See the Panels family.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section enquire" id="enquire" aria-labelledby="enquire-title">
+  <div class="wrap enquire-grid">
+    <div class="enquire-intro">
+      <h2 id="enquire-title">Request a demo or get a quote</h2>
+      <p>Tell Trinity what you are working on. The sales team handles domestic and export enquiries.</p>
+      <p class="concept-note" role="note"><strong>Concept form.</strong> It checks your entries in the browser and sends nothing. To reach Trinity today, email <a href="mailto:sales@trinityenergy.co.in">sales@trinityenergy.co.in</a> or call <a href="tel:+919228004452">+91-922 800 4452</a>.</p>
+    </div>
+
+    <div class="form-card">
+      <div class="tabs" role="tablist" aria-label="Enquiry type">
+        <button type="button" role="tab" id="tab-demo" aria-controls="form-panel" aria-selected="true" data-mode="demo">Request a demo</button>
+        <button type="button" role="tab" id="tab-quote" aria-controls="form-panel" aria-selected="false" tabindex="-1" data-mode="quote">Get a quote</button>
+      </div>
+      <div id="form-panel" role="tabpanel" aria-labelledby="tab-demo">
+        <form id="enquiry-form" novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" autocomplete="name" required>
+            <p class="err" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" autocomplete="organization" required>
+            <p class="err" id="e-company"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+              <p class="err" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <p class="err" id="e-phone"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-family">Product family or service</label>
+            <select id="f-family" name="family" required>
+              <option value="">Choose one</option>
+              <optgroup label="Products">
+                <option>Basic Energy Meters</option>
+                <option>Intelligent Meters &amp; Smart Meters</option>
+                <option>Demand Controllers &amp; Data Loggers</option>
+                <option>Power Factor Correction Relays</option>
+                <option>Passive Filter Reactors</option>
+                <option>Current Transformers</option>
+                <option>Protection Devices</option>
+                <option>Panels</option>
+              </optgroup>
+              <optgroup label="Services">
+                <option>Harmonics Audit &amp; Thermal Audit</option>
+                <option>Energy Management Systems</option>
+                <option>Prepaid Meter Management</option>
+                <option>Smart APFC Management</option>
+              </optgroup>
+              <option>Not sure yet</option>
+            </select>
+            <p class="err" id="e-family"></p>
+          </div>
+          <div class="field quote-only" hidden>
+            <label for="f-qty">Models and quantities <span class="opt">(optional)</span></label>
+            <input id="f-qty" name="qty" placeholder="For example: NEWTON+, 10 units">
+          </div>
+          <div class="field demo-only">
+            <label for="f-city">Site city <span class="opt">(optional)</span></label>
+            <input id="f-city" name="city" autocomplete="address-level2">
+          </div>
+          <div class="field">
+            <label for="f-msg">What should Trinity know? <span class="opt">(optional)</span></label>
+            <textarea id="f-msg" name="message" rows="4"></textarea>
+          </div>
+          <button class="btn btn-wide" type="submit" id="f-submit">Check demo request</button>
+          <div class="form-status" id="form-status" role="status" tabindex="-1" hidden></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section downloads" id="downloads" aria-labelledby="downloads-title">
+  <div class="wrap">
+    <h2 id="downloads-title">Download centre <span class="tag">Sample</span></h2>
+    <p class="section-lede">How a download centre could be organised. No files are attached in this concept; real catalogues and manuals would come from Trinity.</p>
+    <ul class="dl-list" role="list">
+      <li><div><h3>Company product catalogue</h3><p>All eight families in one PDF.</p></div><span class="tag">Sample</span><button type="button" class="btn btn-ghost btn-small" disabled aria-disabled="true">Download (sample)</button></li>
+      <li><div><h3>Family brochures</h3><p>One brochure per product family.</p></div><span class="tag">Sample</span><button type="button" class="btn btn-ghost btn-small" disabled aria-disabled="true">Download (sample)</button></li>
+      <li><div><h3>User manuals</h3><p>Installation and setup guides by model.</p></div><span class="tag">Sample</span><button type="button" class="btn btn-ghost btn-small" disabled aria-disabled="true">Download (sample)</button></li>
+      <li><div><h3>Product registration form</h3><p>Register a product you have bought.</p></div><span class="tag">Sample</span><button type="button" class="btn btn-ghost btn-small" disabled aria-disabled="true">Download (sample)</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section news" id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <h2 id="news-title">News and events</h2>
+    <div class="news-placeholder">
+      <span class="tag">Sample</span>
+      <p><strong>This space would carry Trinity's latest news, exhibitions and case studies.</strong> In a live site it would be kept current from a simple content list, with the newest item first. No news items are shown here so nothing out of date or invented appears.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 id="contact-title">Contact Trinity</h2>
+      <h3>Registered office and works</h3>
+      <address>
+        386, Savli G.I.D.C. Industrial Estate,<br>
+        Nr. Manjusar, At &amp; Po Alindra,<br>
+        Tal. Savli, Dist. Vadodara 391 775,<br>
+        Gujarat, India
+      </address>
+    </div>
+    <dl class="contact-list">
+      <div><dt>Phone</dt><dd><a href="tel:+919228004452">+91-922 800 4452</a>, <a href="tel:+919228004453">4453</a>, <a href="tel:+919228004454">4454</a></dd></div>
+      <div><dt>Customer care</dt><dd><a href="tel:+917043599800">+91-70435 99800</a></dd></div>
+      <div><dt>General enquiries</dt><dd><a href="mailto:info@trinityenergy.co.in">info@trinityenergy.co.in</a></dd></div>
+      <div><dt>Sales and export</dt><dd><a href="mailto:sales@trinityenergy.co.in">sales@trinityenergy.co.in</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Trinity Energy Systems Pvt. Ltd.</p>
+      <p>Change makers in intelligent power quality management.</p>
+    </div>
+    <address>
+      386, Savli G.I.D.C. Industrial Estate, Nr. Manjusar, At &amp; Po Alindra, Tal. Savli, Dist. Vadodara 391 775, Gujarat<br>
+      <a href="tel:+919228004452">+91-922 800 4452</a> / <a href="tel:+919228004453">53</a> / <a href="tel:+919228004454">54</a>, customer care <a href="tel:+917043599800">+91-70435 99800</a><br>
+      <a href="mailto:info@trinityenergy.co.in">info@trinityenergy.co.in</a>, <a href="mailto:sales@trinityenergy.co.in">sales@trinityenergy.co.in</a>
+    </address>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#products">Products</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#enquire" data-form="demo">Request a demo</a>
+      <a href="#enquire" data-form="quote">Get a quote</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#news">News and events</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-more"><span class="tag">Sample</span> A full build would also carry About, Blog, Career, Case studies, Product registration and Become a partner pages.</p>
+    <p class="concept-credit">Independent website redesign concept by Giri Chowdari. Not affiliated with or endorsed by Trinity Energy Systems. Contact: <a href="mailto:vemanagirichowdari@gmail.com">vemanagirichowdari@gmail.com</a>. Items marked “Sample” are placeholders.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

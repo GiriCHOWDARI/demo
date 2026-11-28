@@ -1,27 +1,32 @@
 /* Tocol Machine Tools redesign concept
-   Idea: the engineering drawing sheet. Cool drawing-film grey, drafting ink, cobalt for actions,
-   and a titanium heat-tint band (straw, bronze, violet, blue) used once on the hero rotor.
-   Bronze is reserved for "Sample" flags. */
+   Idea: the engineering drawing sheet. Midnight-navy to steel-blue hero band, crisp white
+   sections with pale blue tints, titanium blue for actions, and a titanium heat-tint band
+   (straw, bronze, violet, blue) used once on the hero rotor. Bronze is reserved for "Sample" flags. */
 :root {
-  --bg: #e8ecf1;
-  --surface: #f8fafc;
-  --surface-2: #dde3ea;
-  --ink: #0d1b2e;
-  --muted: #47566a;
-  --line: #bfc8d4;
-  --line-strong: #7e8b9c;
-  --grid: rgba(13, 27, 46, .055);
-  --accent: #2b3fbf;
-  --accent-hover: #1f2f96;
+  --bg: #f4f8fc;
+  --surface: #ffffff;
+  --surface-2: #e8f0fa;
+  --ink: #0b1a2e;
+  --muted: #44546a;
+  --line: #d3dce8;
+  --line-strong: #74849a;
+  --grid: rgba(20, 99, 216, .05);
+  --accent: #1463d8;
+  --accent-hover: #0f4fb0;
   --accent-ink: #ffffff;
-  --bronze: #7f5210;
-  --bronze-bg: #f3e4c8;
+  --bronze: #8a5a12;
+  --bronze-bg: #f6e8cc;
   --error: #b42318;
-  --ok-bg: #dfe5fb;
+  --ok-bg: #e3eefb;
   --tint-1: #c9a227;
   --tint-2: #a0632a;
   --tint-3: #6b3fa0;
   --tint-4: #2b5fbf;
+  --deep: #071327;
+  --on-deep: #e6edf6;
+  --hero-a: #071327;
+  --hero-b: #0f2a4d;
+  --hero-c: #143a62;
 
   --display: "Saira Semi Condensed", "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
   --body: "Public Sans", "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
@@ -37,34 +42,40 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0b1424;
-    --surface: #111d31;
-    --surface-2: #17253c;
-    --ink: #e3e8f0;
-    --muted: #9dabbd;
-    --line: #26344b;
-    --line-strong: #4f6180;
-    --grid: rgba(227, 232, 240, .045);
-    --accent: #93a3ff;
-    --accent-hover: #b6c1ff;
-    --accent-ink: #0b1424;
-    --bronze: #e9bb6c;
+    --bg: #07111f;
+    --surface: #0d1a2d;
+    --surface-2: #12233b;
+    --ink: #e6edf6;
+    --muted: #a2b2c6;
+    --line: #22344e;
+    --line-strong: #5a7294;
+    --grid: rgba(90, 174, 255, .045);
+    --accent: #5aaeff;
+    --accent-hover: #8cc6ff;
+    --accent-ink: #04101f;
+    --bronze: #eabf73;
     --bronze-bg: #33260f;
     --error: #ff8f80;
-    --ok-bg: #1a2650;
+    --ok-bg: #0f2a4a;
     --tint-1: #e0bd45;
     --tint-2: #c98546;
     --tint-3: #9a70d6;
     --tint-4: #5f8ff0;
+    --deep: #030914;
+    --on-deep: #dfe7f2;
+    --hero-a: #040b17;
+    --hero-b: #0a1f3b;
+    --hero-c: #113459;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0b1424; --surface: #111d31; --surface-2: #17253c; --ink: #e3e8f0; --muted: #9dabbd;
-  --line: #26344b; --line-strong: #4f6180; --grid: rgba(227, 232, 240, .045);
-  --accent: #93a3ff; --accent-hover: #b6c1ff; --accent-ink: #0b1424;
-  --bronze: #e9bb6c; --bronze-bg: #33260f; --error: #ff8f80; --ok-bg: #1a2650;
+  --bg: #07111f; --surface: #0d1a2d; --surface-2: #12233b; --ink: #e6edf6; --muted: #a2b2c6;
+  --line: #22344e; --line-strong: #5a7294; --grid: rgba(90, 174, 255, .045);
+  --accent: #5aaeff; --accent-hover: #8cc6ff; --accent-ink: #04101f;
+  --bronze: #eabf73; --bronze-bg: #33260f; --error: #ff8f80; --ok-bg: #0f2a4a;
   --tint-1: #e0bd45; --tint-2: #c98546; --tint-3: #9a70d6; --tint-4: #5f8ff0;
+  --deep: #030914; --on-deep: #dfe7f2; --hero-a: #040b17; --hero-b: #0a1f3b; --hero-c: #113459;
   color-scheme: dark;
 }
 
@@ -98,7 +109,7 @@ img, svg { max-width: 100%; }
 /* Concept disclaimer */
 .concept-bar {
   margin: 0; padding: 8px var(--gutter);
-  background: var(--ink); color: var(--bg);
+  background: var(--deep); color: var(--on-deep);
   font-size: .8rem; line-height: 1.45; text-align: center;
   overflow-wrap: anywhere;
 }
@@ -170,11 +181,16 @@ img, svg { max-width: 100%; }
 .hero {
   position: relative;
   padding: 48px 0 56px;
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 24px 24px;
-  border-bottom: 1px solid var(--line);
+  /* Hero is a midnight-navy to steel-blue band in both themes; tokens are re-scoped for light-on-dark. */
+  --ink: #eef3fa; --muted: #b4c3d6; --line: #2a4669; --line-strong: #8fa9c9; --surface: #12305a;
+  --accent: #74bdff; --accent-hover: #8cc8ff; --accent-ink: #04101f; --grid: rgba(180, 210, 255, .05);
+  color: var(--ink);
+  background:
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 24px 24px,
+    radial-gradient(ellipse 60% 70% at 80% 45%, rgba(92, 177, 255, .10), transparent 70%),
+    linear-gradient(155deg, var(--hero-a) 0%, var(--hero-b) 55%, var(--hero-c) 100%);
+  border-bottom: 3px solid var(--accent);
 }
 .hero-grid { display: grid; gap: 32px; align-items: center; }
 @media (min-width: 900px) {
@@ -270,12 +286,12 @@ img, svg { max-width: 100%; }
 .spec dd { margin: 2px 0 0; font-family: var(--display); font-weight: 600; font-size: 1.2rem; line-height: 1.2; }
 
 /* Materials matrix */
-.materials { background: var(--surface); border-block: 1px solid var(--line); }
-.matrix-scroll { overflow-x: auto; border: 1px solid var(--line-strong); background: var(--bg); }
+.materials { background: var(--surface-2); border-block: 1px solid var(--line); }
+.matrix-scroll { overflow-x: auto; border: 1px solid var(--line-strong); background: var(--surface); }
 .matrix-scroll:focus-visible { outline-offset: 2px; }
 .matrix { width: 100%; border-collapse: collapse; min-width: 340px; }
 .matrix th, .matrix td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
-.matrix thead th { font-family: var(--display); font-weight: 600; font-size: 1rem; background: var(--surface-2); border-bottom: 1.5px solid var(--line-strong); }
+.matrix thead th { font-family: var(--display); font-weight: 600; font-size: 1rem; background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border-bottom: 1.5px solid var(--line-strong); }
 .matrix tbody th { font-weight: 600; }
 .matrix td:last-child, .matrix th:last-child { text-align: right; }
 .matrix tbody tr:last-child > * { border-bottom: 0; }
@@ -360,8 +376,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 .success ul { margin: 6px 0 10px; padding-left: 20px; }
 
 /* Footer as drawing title block */
-.site-footer { padding: 56px 0 40px; border-top: 2px solid var(--ink); background: var(--surface); }
-.title-block { display: grid; grid-template-columns: 1fr; border: 2px solid var(--ink); }
+.site-footer { padding: 56px 0 40px; border-top: 3px solid var(--accent); background: var(--surface-2); }
+.title-block { display: grid; grid-template-columns: 1fr; border: 2px solid var(--ink); background: var(--surface); }
 .tb-cell { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-bottom: 1px solid var(--ink); min-width: 0; }
 .tb-cell:last-child { border-bottom: 0; }
 .tb-k { font-size: .8rem; color: var(--muted); }

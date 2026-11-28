@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lewis &amp; Sons Enterprises</title>
+<meta name="description" content="Independent redesign concept for Lewis &amp; Sons Enterprises of Austin, Manitoba, a family-owned Canadian manufacturer of beekeeping materials and components.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="notice" role="note">
+  <div class="wrap"><span class="tag">Sample</span> Online ordering coming soon. Orders are currently taken by email.</div>
+</div>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Lewis and Sons Enterprises, back to top">
+      <svg class="brand-mark" viewBox="0 0 40 44" aria-hidden="true">
+        <path d="M20 2 38 12v20L20 42 2 32V12z" fill="#e3a72f"/>
+        <path d="M11 17h18M11 23h18M11 29h18" stroke="#1d3b2a" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text"><b>Lewis &amp; Sons</b><small>Enterprises &middot; Austin, MB</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="menu-label">Menu</span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#kits">Kits</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#why">Why Lewis</a>
+      <a href="#faq">FAQ</a>
+      <a href="#order" class="nav-cta">Order request <span class="count" id="nav-count" aria-label="items in order request">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Family-owned &middot; Austin, Manitoba</p>
+        <h1 id="hero-h">Hive woodenware, <em>built in Canada</em> for working beekeepers.</h1>
+        <p class="lead">Lewis &amp; Sons Enterprises is Canada's leading manufacturer of beekeeping materials and components, making high-quality supers with modern production methods.</p>
+        <div class="hero-cta">
+          <a class="btn btn-amber" href="#kits">Build a kit order</a>
+          <a class="btn btn-ghost" href="#catalog">Browse the catalog</a>
+        </div>
+        <p class="fine">Prices in Canadian funds. Online purchasing and shipping are being finalized.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 400">
+          <defs>
+            <pattern id="hex" width="28" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(1.1)">
+              <path d="M14 0 28 8v16L14 32 0 24V8zM14 32v16.5" fill="none" stroke="#2f5a40" stroke-width="2"/>
+            </pattern>
+          </defs>
+          <circle cx="220" cy="200" r="190" fill="#274d37"/>
+          <circle cx="220" cy="200" r="190" fill="url(#hex)"/>
+          <!-- hive stack -->
+          <g transform="translate(110 70)">
+            <path d="M-12 18 L112 -6 L236 18 V34 H-12Z" fill="#c9cfc6"/>
+            <rect x="-6" y="34" width="236" height="10" fill="#8b9389"/>
+            <rect x="0" y="44" width="224" height="74" rx="3" fill="#e3a72f"/>
+            <rect x="0" y="44" width="224" height="10" fill="#c98d1c"/>
+            <rect x="86" y="72" width="52" height="12" rx="6" fill="#9a6814"/>
+            <rect x="0" y="122" width="224" height="74" rx="3" fill="#ecb94e"/>
+            <rect x="0" y="122" width="224" height="10" fill="#d29a2a"/>
+            <rect x="86" y="150" width="52" height="12" rx="6" fill="#9a6814"/>
+            <rect x="0" y="200" width="224" height="74" rx="3" fill="#e3a72f"/>
+            <rect x="0" y="200" width="224" height="10" fill="#c98d1c"/>
+            <rect x="86" y="228" width="52" height="12" rx="6" fill="#9a6814"/>
+            <path d="M-14 278 H238 L246 300 H-22Z" fill="#f3e9d2"/>
+            <rect x="80" y="282" width="64" height="8" rx="2" fill="#1d3b2a"/>
+            <circle cx="160" cy="286" r="5" fill="#f2d14b"/>
+          </g>
+          <!-- bees -->
+          <g fill="#f2d14b">
+            <ellipse cx="70" cy="120" rx="9" ry="6"/><ellipse cx="380" cy="90" rx="9" ry="6"/><ellipse cx="370" cy="320" rx="9" ry="6"/>
+          </g>
+          <g fill="#fbf6ea" opacity=".85">
+            <ellipse cx="66" cy="113" rx="5" ry="3"/><ellipse cx="376" cy="83" rx="5" ry="3"/><ellipse cx="366" cy="313" rx="5" ry="3"/>
+          </g>
+          <path d="M80 122 q30 20 40 0 t40 -10" fill="none" stroke="#f2d14b" stroke-width="2" stroke-dasharray="4 6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <h2 id="why-h" class="center">Why beekeepers choose Lewis</h2>
+      <ul class="hex-list">
+        <li>
+          <svg viewBox="0 0 48 52" aria-hidden="true"><path d="M24 2 46 14v24L24 50 2 38V14z" fill="#e3a72f"/><path d="M16 30c0-8 16-8 16 0 0 6-16 6-16 0zM24 18v6" stroke="#1d3b2a" stroke-width="3" fill="none"/></svg>
+          <h3>Family-owned</h3>
+          <p>A family business based in Austin, Manitoba.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 52" aria-hidden="true"><path d="M24 2 46 14v24L24 50 2 38V14z" fill="#e3a72f"/><path d="M13 20h22v16H13zM13 26h22" stroke="#1d3b2a" stroke-width="3" fill="none"/></svg>
+          <h3>High-quality supers</h3>
+          <p>Supers and hive components made to a high standard.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 52" aria-hidden="true"><path d="M24 2 46 14v24L24 50 2 38V14z" fill="#e3a72f"/><circle cx="24" cy="26" r="8" stroke="#1d3b2a" stroke-width="3" fill="none"/><path d="M24 14v4M24 34v4M12 26h4M32 26h4" stroke="#1d3b2a" stroke-width="3"/></svg>
+          <h3>Modern production</h3>
+          <p>Modern production methods across the workshop.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 52" aria-hidden="true"><path d="M24 2 46 14v24L24 50 2 38V14z" fill="#e3a72f"/><path d="M14 30l6-12 4 8 4-4 6 8z" fill="#1d3b2a"/></svg>
+          <h3>Made in Canada</h3>
+          <p>Canada's leading manufacturer of beekeeping materials.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kits" id="kits" aria-labelledby="kits-h">
+    <div class="wrap">
+      <p class="eyebrow">Beekeeping kits</p>
+      <h2 id="kits-h">Pick a kit, set the quantity, add it to your order request</h2>
+      <p class="sub">Both kits come assembled and dipped. Compare what is in each box below.</p>
+
+      <div class="kit-grid">
+        <article class="kit" aria-labelledby="k1-h">
+          <div class="kit-top">
+            <svg viewBox="0 0 120 90" aria-hidden="true" class="kit-art">
+              <path d="M10 18 60 6l50 12v8H10z" fill="#c9cfc6"/><rect x="14" y="26" width="92" height="40" rx="2" fill="#e3a72f"/><rect x="44" y="40" width="32" height="7" rx="3" fill="#9a6814"/><path d="M8 68h104l4 10H4z" fill="#1d3b2a"/>
+            </svg>
+            <div>
+              <h3 id="k1-h">Startup Kit</h3>
+              <p class="price">from <b>CA$131.33</b></p>
+            </div>
+          </div>
+          <p class="kit-note">Assembled and dipped. A single-super starter hive.</p>
+          <ul class="contents">
+            <li>1 commercial super</li>
+            <li>10 frames with foundation</li>
+            <li>Inner cover</li>
+            <li>Telescopic lid with metal</li>
+            <li>Lewis sloped bottom board</li>
+            <li>Entrance reducer</li>
+            <li>Yellow plug</li>
+          </ul>
+        </article>
+
+        <article class="kit kit-alt" aria-labelledby="k2-h">
+          <div class="kit-top">
+            <svg viewBox="0 0 120 90" aria-hidden="true" class="kit-art">
+              <path d="M18 4 60 -4l42 8v6H18z" fill="#c9cfc6"/><rect x="20" y="10" width="80" height="18" rx="2" fill="#e3a72f"/><rect x="20" y="30" width="80" height="18" rx="2" fill="#ecb94e"/><rect x="20" y="50" width="80" height="18" rx="2" fill="#e3a72f"/><path d="M14 70h92l4 10H10z" fill="#fbf6ea"/>
+            </svg>
+            <div>
+              <h3 id="k2-h">Producer Kit</h3>
+              <p class="price">Price <b>to be confirmed</b> <span class="tag tag-soft">Sample</span></p>
+            </div>
+          </div>
+          <p class="kit-note">Assembled and dipped. Three supers for a producing colony.</p>
+          <ul class="contents">
+            <li>3 commercial supers</li>
+            <li>30 frames with foundation</li>
+            <li>Inner cover</li>
+            <li>Telescopic lid with metal</li>
+            <li>Lewis sloped bottom board</li>
+            <li>Plastic queen excluder</li>
+            <li>Bee escape</li>
+            <li>Entrance reducer</li>
+            <li>Yellow plug</li>
+          </ul>
+        </article>
+
+        <form class="builder" id="builder" aria-labelledby="builder-h">
+          <h3 id="builder-h">Kit builder</h3>
+          <fieldset>
+            <legend>Choose a kit</legend>
+            <label class="opt"><input type="radio" name="kit" value="startup" checked> <span>Startup Kit <small>from CA$131.33</small></span></label>
+            <label class="opt"><input type="radio" name="kit" value="producer"> <span>Producer Kit <small>price to be confirmed</small></span></label>
+          </fieldset>
+          <div class="qty-row">
+            <span id="qty-l">Quantity</span>
+            <div class="stepper" role="group" aria-labelledby="qty-l">
+              <button type="button" data-step="-1" aria-label="Decrease quantity">&minus;</button>
+              <input id="kit-qty" type="number" min="1" max="99" value="1" inputmode="numeric" aria-labelledby="qty-l">
+              <button type="button" data-step="1" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <p class="builder-est" id="builder-est" aria-live="polite">Estimate: CA$131.33</p>
+          <button class="btn btn-amber full" type="submit">Add kit to order request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog" aria-labelledby="cat-h">
+    <div class="wrap">
+      <div class="cat-head">
+        <div>
+          <p class="eyebrow">Catalog</p>
+          <h2 id="cat-h">Products, components and hive parts</h2>
+          <p class="sub">Apart from the two kits, listings below are sample placeholders showing how the catalog could work. Names, details and prices would come from Lewis &amp; Sons.</p>
+        </div>
+        <div class="cat-tools">
+          <div class="tabs" role="group" aria-label="Filter by category">
+            <button type="button" data-cat="all" aria-pressed="true">All</button>
+            <button type="button" data-cat="kits" aria-pressed="false">Kits</button>
+            <button type="button" data-cat="products" aria-pressed="false">Products</button>
+            <button type="button" data-cat="components" aria-pressed="false">Components</button>
+            <button type="button" data-cat="hive" aria-pressed="false">Hive</button>
+          </div>
+          <label class="search"><span class="sr-only">Search the catalog</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="2"/></svg>
+            <input id="cat-search" type="search" placeholder="Search, e.g. frames" autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <p class="status" id="cat-status" aria-live="polite">10 items shown</p>
+      <ul class="cards" id="cards">
+        <li data-cat="kits" data-id="startup" data-name="Startup Kit" data-price="13133">
+          <span class="cat-label">Kits</span><h3>Startup Kit</h3><p>Assembled and dipped. 1 commercial super, 10 frames with foundation and more.</p>
+          <p class="card-price">from CA$131.33</p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="kits" data-id="producer" data-name="Producer Kit" data-price="">
+          <span class="cat-label">Kits</span><h3>Producer Kit</h3><p>Assembled and dipped. 3 commercial supers, 30 frames with foundation and more.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="hive" data-id="super" data-name="Commercial super (sample listing)" data-price="">
+          <span class="cat-label">Hive</span><h3>Commercial super</h3><p>Sample listing for a single super sold separately.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="hive" data-id="bottom" data-name="Lewis sloped bottom board (sample listing)" data-price="">
+          <span class="cat-label">Hive</span><h3>Lewis sloped bottom board</h3><p>Sample listing for the bottom board found in both kits.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="hive" data-id="lid" data-name="Telescopic lid with metal (sample listing)" data-price="">
+          <span class="cat-label">Hive</span><h3>Telescopic lid with metal</h3><p>Sample listing for a replacement lid.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="components" data-id="frames" data-name="Frames with foundation (sample listing)" data-price="">
+          <span class="cat-label">Components</span><h3>Frames with foundation</h3><p>Sample listing. Pack sizes to be confirmed.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="components" data-id="excluder" data-name="Plastic queen excluder (sample listing)" data-price="">
+          <span class="cat-label">Components</span><h3>Plastic queen excluder</h3><p>Sample listing for the excluder in the Producer Kit.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="components" data-id="escape" data-name="Bee escape (sample listing)" data-price="">
+          <span class="cat-label">Components</span><h3>Bee escape</h3><p>Sample listing for a bee escape sold separately.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="products" data-id="prodA" data-name="Placeholder product A (sample)" data-price="">
+          <span class="cat-label">Products</span><h3>Placeholder product A</h3><p>Sample slot for an item from the Products range.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+        <li data-cat="products" data-id="prodB" data-name="Placeholder product B (sample)" data-price="">
+          <span class="cat-label">Products</span><h3>Placeholder product B</h3><p>Sample slot for an item from the Products range.</p>
+          <p class="card-price">Price to be confirmed <span class="tag tag-soft">Sample</span></p><button type="button" class="add">Add to order</button>
+        </li>
+      </ul>
+      <p class="empty" id="cat-empty" hidden>No items match. Try another word or category.</p>
+    </div>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="order-h">
+    <div class="wrap order-grid">
+      <div class="order-left">
+        <p class="eyebrow eyebrow-light">Order request</p>
+        <h2 id="order-h">Your order, written up as an email</h2>
+        <p>Online ordering is coming soon. For now, this page drafts the order email for you. <span class="tag">Sample</span> In this concept nothing is sent.</p>
+        <ul class="cart" id="cart" aria-label="Items in order request"></ul>
+        <p class="cart-empty" id="cart-empty">No items yet. Add a kit or a catalog item.</p>
+        <p class="cart-total" id="cart-total" hidden></p>
+      </div>
+
+      <form class="order-form" id="order-form" novalidate aria-labelledby="of-h">
+        <h3 id="of-h">Your details <span class="tag tag-soft">Sample form</span></h3>
+        <div class="grid-2">
+          <label class="fld"><span>Name</span><input name="name" autocomplete="name" required></label>
+          <label class="fld"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+          <label class="fld"><span>Province / territory</span>
+            <select name="province" required>
+              <option value="">Choose&hellip;</option>
+              <option>Alberta</option><option>British Columbia</option><option>Manitoba</option><option>New Brunswick</option><option>Newfoundland and Labrador</option><option>Northwest Territories</option><option>Nova Scotia</option><option>Nunavut</option><option>Ontario</option><option>Prince Edward Island</option><option>Quebec</option><option>Saskatchewan</option><option>Yukon</option>
+            </select>
+          </label>
+          <label class="fld"><span>Pickup or shipping</span>
+            <select name="delivery"><option>Not sure yet</option><option>Pickup in Austin, MB</option><option>Shipping (to be arranged)</option></select>
+          </label>
+        </div>
+        <label class="fld"><span>Notes (optional)</span><textarea name="notes" rows="3"></textarea></label>
+
+        <div class="preview">
+          <div class="preview-head"><span>Email preview</span><button type="button" class="copy" id="copy-btn">Copy text</button></div>
+          <pre id="email-preview" tabindex="0" aria-label="Order email preview"></pre>
+        </div>
+        <p class="form-msg" role="alert" hidden></p>
+        <div class="form-foot">
+          <button class="btn btn-amber" type="submit">Send order request (sample)</button>
+          <small>Sample only: nothing is sent.</small>
+        </div>
+        <div class="done" role="status" tabindex="-1" hidden><b>Thanks, your sample order request is ready.</b> Nothing left your browser. On a live site this summary would go to Lewis &amp; Sons by email.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq-wrap">
+      <h2 id="faq-h">Questions</h2>
+      <p class="sub"><span class="tag tag-soft">Sample answers</span> Wording to be confirmed by Lewis &amp; Sons.</p>
+      <details><summary>Can I buy online?</summary><p>Not yet. Online purchasing and shipping are not finalized, so orders are currently placed by email. This concept drafts that email for you.</p></details>
+      <details><summary>What currency are prices in?</summary><p>Prices are in Canadian funds.</p></details>
+      <details><summary>Do the kits come assembled?</summary><p>Yes. Both the Startup Kit and the Producer Kit are assembled and dipped.</p></details>
+      <details><summary>What is the difference between the two kits?</summary><p>The Startup Kit has 1 commercial super and 10 frames with foundation. The Producer Kit has 3 commercial supers and 30 frames with foundation, and adds a plastic queen excluder and a bee escape.</p></details>
+      <details><summary>How much is shipping?</summary><p>Placeholder answer. Shipping options and costs would be confirmed by Lewis &amp; Sons.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-brand">Lewis &amp; Sons Enterprises</p>
+      <p>#40 Beaver St, Austin, Manitoba, Canada</p>
+      <p>Family-owned manufacturer of beekeeping materials and components.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#kits">Kits</a><a href="#catalog">Catalog</a><a href="#order">Order request</a><a href="#faq">FAQ</a>
+    </nav>
+  </div>
+  <div class="wrap legal">
+    <p><span class="tag">Sample</span> Independent redesign concept by Giri Chowdari — not affiliated with, or endorsed by, Lewis &amp; Sons Enterprises. Content is illustrative.</p>
+    <p>Contact: <a href="mailto:vemanagirichowdari@gmail.com">vemanagirichowdari@gmail.com</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

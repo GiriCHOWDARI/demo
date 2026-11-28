@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J B Gury Manufacturing</title>
+<meta name="description" content="Independent redesign concept for J B Gury Manufacturing, Inc., St. Louis, Missouri: a family-run maker of industrial cutting machinery and blades.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<div class="concept-strip" role="note">
+  <span class="tag tag-amber">Sample</span>
+  <span data-i18n="strip">Independent redesign concept. Not the official J B Gury website.</span>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="J B Gury Manufacturing, back to top">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="2" width="44" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M10 34 L38 14" stroke="#f2a900" stroke-width="5" stroke-linecap="round"/>
+        <path d="M10 14h12M10 22h8M26 34h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text"><strong>J B Gury</strong><small>Manufacturing, Inc.</small></span>
+    </a>
+
+    <div class="header-tools">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only" data-i18n="menu">Menu</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#products" data-i18n="nav.products">Products</a></li>
+        <li><a href="#why" data-i18n="nav.why">Why Gury</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a class="nav-cta" href="#rfq" data-i18n="nav.rfq">Parts RFQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">St. Louis, Missouri &middot; Torreón, Coahuila</p>
+        <h1 id="hero-title" data-i18n="hero.title">Cutting machinery and blades, built by one family for 130+ years.</h1>
+        <p class="lede" data-i18n="hero.lede">J B Gury Manufacturing is a fourth-generation, family-run maker of industrial cutting machinery and blades, with Gury de Mexico serving customers from Torreón.</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="#rfq" data-i18n="hero.cta1">Request parts quote</a>
+          <a class="btn btn-ghost" href="#products" data-i18n="hero.cta2">Browse products</a>
+        </div>
+      </div>
+
+      <figure class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 340" role="presentation">
+          <defs>
+            <linearGradient id="steel" x1="0" x2="1">
+              <stop offset="0" stop-color="#9aa6b4"/><stop offset=".5" stop-color="#d9dfe6"/><stop offset="1" stop-color="#8a96a5"/>
+            </linearGradient>
+            <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="4" height="8" fill="#f2a900"/><rect x="4" width="4" height="8" fill="#13233f"/>
+            </pattern>
+          </defs>
+          <rect x="40" y="290" width="340" height="18" fill="#2d4062"/>
+          <rect x="70" y="60" width="30" height="230" fill="#2d4062"/>
+          <rect x="320" y="60" width="30" height="230" fill="#2d4062"/>
+          <rect x="60" y="40" width="300" height="34" rx="3" fill="#1c2f50" stroke="#5b6e8c"/>
+          <g class="blade">
+            <rect x="100" y="80" width="220" height="70" fill="#3a4f74"/>
+            <path d="M100 150 L320 150 L320 168 L100 186 Z" fill="url(#steel)"/>
+          </g>
+          <rect x="100" y="236" width="220" height="12" fill="url(#hatch)"/>
+          <rect x="100" y="248" width="220" height="42" fill="#24375a"/>
+          <g fill="#d9dfe6" opacity=".9">
+            <rect x="130" y="216" width="160" height="6"/><rect x="130" y="224" width="160" height="6"/><rect x="130" y="208" width="160" height="6"/>
+          </g>
+          <circle cx="85" cy="57" r="6" fill="#f2a900"/>
+          <circle cx="335" cy="57" r="6" fill="#f2a900"/>
+        </svg>
+        <figcaption class="badge-seal">
+          <strong>130+</strong><span data-i18n="hero.seal">years &middot; 4th generation</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Key facts">
+    <div class="wrap facts-row">
+      <div class="fact"><strong>130+</strong><span data-i18n="facts.1">years family-run</span></div>
+      <div class="fact"><strong>4th</strong><span data-i18n="facts.2">generation</span></div>
+      <div class="fact"><strong>2</strong><span data-i18n="facts.3">locations: St. Louis &amp; Torreón</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow dark">Why Gury <span class="tag">Sample copy</span></p>
+        <h2 id="why-title">What a buyer should find in one visit</h2>
+      </header>
+      <ol class="feature-list">
+        <li>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L34 10" stroke="#13233f" stroke-width="4" stroke-linecap="round"/><rect x="4" y="30" width="32" height="5" fill="#f2a900"/></svg>
+          <h3>Machines and blades from one maker</h3>
+          <p>Cutting machinery and the blades that go in it, from a single family-run manufacturer.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="#13233f" stroke-width="4"/><path d="M20 10v10l7 5" stroke="#f2a900" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+          <h3>Heritage you can talk to</h3>
+          <p>Four generations of the same family running the shop, now well past 130 years.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32V14l12-8 12 8v18z" fill="none" stroke="#13233f" stroke-width="4" stroke-linejoin="round"/><rect x="16" y="22" width="8" height="10" fill="#f2a900"/></svg>
+          <h3>North of the border and south</h3>
+          <p>St. Louis, Missouri, plus Gury de Mexico in Torreón for customers in Mexico.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="6" width="24" height="28" rx="2" fill="none" stroke="#13233f" stroke-width="4"/><path d="M14 15h12M14 22h8" stroke="#f2a900" stroke-width="4" stroke-linecap="round"/></svg>
+          <h3>A faster parts request</h3>
+          <p>A short RFQ form in English or Spanish, so a maintenance team can ask for a part in minutes.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-steel" id="products" aria-labelledby="products-title">
+    <div class="wrap catalog">
+      <header class="section-head">
+        <p class="eyebrow dark">Catalog <span class="tag">Sample listings</span></p>
+        <h2 id="products-title">Products</h2>
+        <p class="muted">Placeholder cards showing how the real range could be organised. Names and descriptions are illustrative only.</p>
+      </header>
+
+      <div class="catalog-layout">
+        <aside class="filters" aria-label="Filter products">
+          <p class="filters-title" id="filter-label">Show</p>
+          <div class="filter-group" role="group" aria-labelledby="filter-label">
+            <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span class="count" data-count="all"></span></button>
+            <button type="button" class="chip" data-filter="machine" aria-pressed="false">Machines <span class="count" data-count="machine"></span></button>
+            <button type="button" class="chip" data-filter="blade" aria-pressed="false">Blades <span class="count" data-count="blade"></span></button>
+            <button type="button" class="chip" data-filter="part" aria-pressed="false">Parts <span class="count" data-count="part"></span></button>
+          </div>
+          <label class="search">
+            <span>Search</span>
+            <input type="search" id="product-search" placeholder="e.g. blade" autocomplete="off">
+          </label>
+        </aside>
+
+        <div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+          <ul class="product-grid" id="product-grid">
+            <li class="product" data-type="machine" data-name="cutting machine sample a">
+              <div class="product-art art-machine" aria-hidden="true"></div>
+              <span class="tag">Sample</span>
+              <h3>Cutting machine &mdash; sample A</h3>
+              <p>Placeholder for a machine family overview, key uses and a link to its spec sheet.</p>
+              <p class="kind">Machine</p>
+            </li>
+            <li class="product" data-type="machine" data-name="cutting machine sample b">
+              <div class="product-art art-machine alt" aria-hidden="true"></div>
+              <span class="tag">Sample</span>
+              <h3>Cutting machine &mdash; sample B</h3>
+              <p>Placeholder for a second machine family. Specifications to come from Gury.</p>
+              <p class="kind">Machine</p>
+            </li>
+            <li class="product" data-type="blade" data-name="straight blade sample">
+              <div class="product-art art-blade" aria-hidden="true"></div>
+              <span class="tag">Sample</span>
+              <h3>Straight blade &mdash; sample</h3>
+              <p>Placeholder blade listing: material, length and fit details would go here.</p>
+              <p class="kind">Blade</p>
+            </li>
+            <li class="product" data-type="blade" data-name="replacement blade sample">
+              <div class="product-art art-blade alt" aria-hidden="true"></div>
+              <span class="tag">Sample</span>
+              <h3>Replacement blade &mdash; sample</h3>
+              <p>Placeholder for a blade matched to an existing machine.</p>
+              <p class="kind">Blade</p>
+            </li>
+            <li class="product" data-type="part" data-name="wear part sample">
+              <div class="product-art art-part" aria-hidden="true"></div>
+              <span class="tag">Sample</span>
+              <h3>Wear part &mdash; sample</h3>
+              <p>Placeholder for a common wear part. Quote it with the RFQ form below.</p>
+              <p class="kind">Part</p>
+            </li>
+            <li class="product" data-type="part" data-name="service kit sample">
+              <div class="product-art art-part alt" aria-hidden="true"></div>
+              <span class="tag">Sample</span>
+              <h3>Service kit &mdash; sample</h3>
+              <p>Placeholder for a grouped kit of maintenance parts.</p>
+              <p class="kind">Part</p>
+            </li>
+          </ul>
+          <p class="empty" id="empty-state" hidden>No sample products match. Try another filter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rfq" aria-labelledby="rfq-title">
+    <div class="wrap rfq-layout">
+      <div class="rfq-intro">
+        <p class="eyebrow dark"><span data-i18n="form.eyebrow">Parts RFQ</span> <span class="tag tag-amber">Sample form</span></p>
+        <h2 id="rfq-title" data-i18n="form.title">Request a parts quote</h2>
+        <p data-i18n="form.intro">Tell us the machine and the part. This concept form does not send anything; it shows how the request could work.</p>
+        <ul class="ticks">
+          <li data-i18n="form.tick1">Machine details first, so the right part is quoted</li>
+          <li data-i18n="form.tick2">Available in English and Spanish</li>
+        </ul>
+      </div>
+
+      <form class="rfq-form" id="rfq-form" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="form.name">Full name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <p class="error" data-i18n="form.req" hidden>This field is required.</p>
+        </div>
+        <div class="field">
+          <label for="f-company" data-i18n="form.company">Company</label>
+          <input id="f-company" name="company" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="form.email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <p class="error" data-i18n="form.emailErr" hidden>Enter a valid email address.</p>
+        </div>
+        <div class="field">
+          <label for="f-country" data-i18n="form.country">Country</label>
+          <select id="f-country" name="country">
+            <option value="us" data-i18n="form.us">United States</option>
+            <option value="mx" data-i18n="form.mx">Mexico</option>
+            <option value="other" data-i18n="form.other">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-machine" data-i18n="form.machine">Machine model / serial (if known)</label>
+          <input id="f-machine" name="machine" type="text">
+        </div>
+        <div class="field">
+          <label for="f-part" data-i18n="form.part">Part needed</label>
+          <input id="f-part" name="part" type="text" required>
+          <p class="error" data-i18n="form.req" hidden>This field is required.</p>
+        </div>
+        <div class="field">
+          <label for="f-qty" data-i18n="form.qty">Quantity</label>
+          <input id="f-qty" name="qty" type="number" min="1" value="1" inputmode="numeric">
+        </div>
+        <div class="field field-wide">
+          <label for="f-notes" data-i18n="form.notes">Notes</label>
+          <textarea id="f-notes" name="notes" rows="4"></textarea>
+        </div>
+        <div class="field-wide form-actions">
+          <button type="submit" class="btn btn-amber" data-i18n="form.submit">Send RFQ (sample)</button>
+          <p class="fine" data-i18n="form.fine">Sample only: nothing leaves this page.</p>
+        </div>
+        <div class="confirm field-wide" id="rfq-confirm" role="status" tabindex="-1" hidden>
+          <strong data-i18n="form.okTitle">Thanks, this was a sample.</strong>
+          <span data-i18n="form.okBody">In the real site, the Gury parts team would receive your request. Nothing was sent from this concept.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section-navy" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">A family business, four generations in</h2>
+        <p>J B Gury Manufacturing, Inc. is based in St. Louis, Missouri. The company has been family-run for more than 130 years and is now in its fourth generation, making industrial cutting machinery and blades.</p>
+        <p>Gury de Mexico, in Torreón, extends the business to customers in Mexico.</p>
+      </div>
+      <ol class="timeline" aria-label="Generations (illustrative)">
+        <li><span>1st</span> Founding generation <em class="tag tag-dark">Placeholder</em></li>
+        <li><span>2nd</span> Second generation <em class="tag tag-dark">Placeholder</em></li>
+        <li><span>3rd</span> Third generation <em class="tag tag-dark">Placeholder</em></li>
+        <li class="now"><span>4th</span> Today: fourth generation</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <header class="section-head">
+        <p class="eyebrow dark">FAQ <span class="tag">Sample answers</span></p>
+        <h2 id="faq-title">Questions buyers ask</h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary>Where is J B Gury based?</summary>
+          <p>St. Louis, Missouri, USA. Gury de Mexico operates from Torreón.</p>
+        </details>
+        <details>
+          <summary>What does Gury make?</summary>
+          <p>Industrial cutting machinery and blades. The product cards on this concept are placeholders, not the actual range.</p>
+        </details>
+        <details>
+          <summary>Can I request a quote in Spanish?</summary>
+          <p>In this concept, yes: use the EN/ES toggle in the header to switch the hero, navigation and RFQ form labels.</p>
+        </details>
+        <details>
+          <summary>How long does a parts quote take?</summary>
+          <p>Placeholder answer. Real lead times would come from the Gury team.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">J B Gury Manufacturing, Inc.</p>
+      <p>St. Louis, Missouri, USA &middot; Gury de Mexico, Torreón</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#rfq">Parts RFQ</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap disclaimer">
+    <p><span class="tag tag-amber">Sample</span> Independent redesign concept by Giri Chowdari — not affiliated with, or endorsed by, J B Gury Manufacturing, Inc. Content is illustrative.</p>
+    <p>Contact: <a href="mailto:vemanagirichowdari@gmail.com">vemanagirichowdari@gmail.com</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

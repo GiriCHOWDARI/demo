@@ -1,7 +1,7 @@
 /* Hotel Simha Skylight — concept site behaviour (plain JS, progressive enhancement) */
 
 // Contact details — the hotel fills these in. Leave empty and the related buttons stay hidden.
-const HOTEL = { phone: '', whatsapp: '', email: '' };
+const HOTEL = { phone: '+91 79976 66209', whatsapp: '+91 79976 66209', email: '' };
 
 (function () {
   'use strict';
